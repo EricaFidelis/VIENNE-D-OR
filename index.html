@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: { extend: { colors: { vienne: { bordo: '#800020' } } } }
+      }
+    </script>
+</head>
+<body class="bg-black text-white font-sans">
+
+    <div class="bg-vienne-bordo text-[9px] uppercase tracking-widest text-center py-2 font-bold">
+        Frete grátis para todo o Brasil | Parcele em até 10x sem juros
+    </div>
+
+    <nav class="flex justify-between items-center py-10 px-12 border-b border-gray-800 sticky top-0 bg-black z-50">
+        <h1 class="text-3xl font-serif cursor-pointer hover:text-vienne-bordo transition" onclick="window.location.reload()">VIENNE D'OR</h1>
+        <div class="space-x-8 uppercase text-[10px] tracking-widest font-bold">
+            <a href="#produtos" class="hover:text-vienne-bordo transition">Coleções</a>
+            <a href="#essencia" class="hover:text-vienne-bordo transition">Essência</a>
+            <a href="#entregas" class="hover:text-vienne-bordo transition">Entregas</a>
+        </div>
+    </nav>
+
+    <main id="produtos" class="max-w-7xl mx-auto px-6 py-24">
+        <div class="flex justify-center space-x-8 mb-16 text-[10px] uppercase tracking-widest text-gray-500">
+            <span class="cursor-pointer hover:text-white border-b border-white text-white">Todos</span>
+            <span class="cursor-pointer hover:text-white">Casamento</span>
+            <span class="cursor-pointer hover:text-white">Bodas</span>
+            <span class="cursor-pointer hover:text-white">Aniversário</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="group cursor-pointer"><div class="bg-black aspect-[3/4] border border-gray-800 overflow-hidden"><img src="Joia 1.png" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"></div><div class="mt-6 text-center"><h3 class="text-sm uppercase tracking-widest">Anel Eternidade</h3><p class="text-[12px] text-gray-500">R$ 2.500,00</p></div></div>
+            <div class="group cursor-pointer"><div class="bg-black aspect-[3/4] border border-gray-800 overflow-hidden"><img src="Joia 2.png" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"></div><div class="mt-6 text-center"><h3 class="text-sm uppercase tracking-widest">Anel Aura</h3><p class="text-[12px] text-gray-500">R$ 1.800,00</p></div></div>
+            <div class="group cursor-pointer"><div class="bg-black aspect-[3/4] border border-gray-800 overflow-hidden"><img src="Joia 3.png" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"></div><div class="mt-6 text-center"><h3 class="text-sm uppercase tracking-widest">Brincos Infinitum</h3><p class="text-[12px] text-gray-500">R$ 1.800,00</p></div></div>
+        </div>
+    </main>
+
+    <section id="essencia" class="py-24 bg-gray-950 text-center border-t border-gray-800">
+        <h3 class="text-[10px] uppercase tracking-[0.3em] mb-12 text-vienne-bordo font-bold">Nossa Essência</h3>
+        <p class="max-w-3xl mx-auto text-gray-300 text-lg italic leading-relaxed px-6">
+            "A Vienne d'Or nasceu da união entre a tradição artesanal e a busca pelo brilho eterno. 
+            Cada joia que criamos é pensada para transcender o tempo, transformando sentimentos em ouro e gemas. 
+            Mais do que acessórios, acreditamos na criação de heranças que atravessam gerações."
+        </p>
+    </section>
+
+    <section class="py-24">
+        <h3 class="text-center text-[10px] uppercase tracking-[0.3em] mb-16 text-vienne-bordo font-bold">O que dizem de nós</h3>
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 px-6">
+            <blockquote class="text-gray-300 text-sm italic">"A delicadeza do acabamento é inigualável. Uma experiência de luxo real." — <span class="not-italic font-bold text-white text-[10px]">HELENA M.</span></blockquote>
+            <blockquote class="text-gray-300 text-sm italic">"Recebi meu anel impecável, o cuidado com a embalagem é algo de outro mundo." — <span class="not-italic font-bold text-white text-[10px]">BEATRIZ G.</span></blockquote>
+            <blockquote class="text-gray-300 text-sm italic">"Comprei para o meu noivado e a qualidade da pedra é surpreendente. Recomendo muito!" — <span class="not-italic font-bold text-white text-[10px]">RICARDO S.</span></blockquote>
+            <blockquote class="text-gray-300 text-sm italic">"Atendimento impecável via chat, me ajudaram a escolher o tamanho exato. Parabéns!" — <span class="not-italic font-bold text-white text-[10px]">JULIA P.</span></blockquote>
+        </div>
+    </section>
+
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/69b2a9e080878f1c37ded715/1jjgupa6k';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+</body>
+</html>
